@@ -1,0 +1,23 @@
+{
+  "subject": "Financial Reporting",
+  "course": "CA Final",
+  "chapters": [
+    { "chapter_no": 1, "chapter_name": "Introduction to Indian Accounting Standards" },
+    { "chapter_no": 2, "chapter_name": "Conceptual Framework for Financial Reporting under Indian Accounting Standards (Ind AS)" },
+    { "chapter_no": 3, "chapter_name": "Ind AS on Presentation of General Purpose Financial Statements" },
+    { "chapter_no": 4, "chapter_name": "Ind AS on Measurement based on Accounting Policies" },
+    { "chapter_no": 5, "chapter_name": "Ind AS on Assets of the Financial Statements" },
+    { "chapter_no": 6, "chapter_name": "Ind AS on Liabilities of the Financial Statements" },
+    { "chapter_no": 7, "chapter_name": "Ind AS on Items impacting the Financial Statements" },
+    { "chapter_no": 8, "chapter_name": "Ind AS on Disclosures in the Financial Statements" },
+    { "chapter_no": 9, "chapter_name": "Ind AS 115: Revenue from Contracts with Customers" },
+    { "chapter_no": 10, "chapter_name": "Other Indian Accounting Standards" },
+    { "chapter_no": 11, "chapter_name": "Accounting and Reporting of Financial Instruments" },
+    { "chapter_no": 12, "chapter_name": "Ind AS 103: Business Combinations" },
+    { "chapter_no": 13, "chapter_name": "Consolidated and Separate Financial Statements of Group Entities" },
+    { "chapter_no": 14, "chapter_name": "Ind AS 101: First-time Adoption of Ind AS" },
+    { "chapter_no": 15, "chapter_name": "Analysis of Financial Statements" },
+    { "chapter_no": 16, "chapter_name": "Professional and Ethical Duty of a Chartered Accountant" },
+    { "chapter_no": 17, "chapter_name": "Accounting and Technology" }
+  ]
+}

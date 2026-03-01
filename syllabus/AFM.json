@@ -1,0 +1,21 @@
+{
+  "subject": "Advanced Financial Management",
+  "course": "CA Final (New Course)",
+  "chapters": [
+    { "chapter_no": 1, "chapter_name": "Financial Policy and Corporate Strategy" },
+    { "chapter_no": 2, "chapter_name": "Risk Management" },
+    { "chapter_no": 3, "chapter_name": "Advanced Capital Budgeting Decisions" },
+    { "chapter_no": 4, "chapter_name": "Security Analysis" },
+    { "chapter_no": 5, "chapter_name": "Security Valuation" },
+    { "chapter_no": 6, "chapter_name": "Portfolio Management" },
+    { "chapter_no": 7, "chapter_name": "Securitization" },
+    { "chapter_no": 8, "chapter_name": "Mutual Funds" },
+    { "chapter_no": 9, "chapter_name": "Derivatives Analysis and Valuation" },
+    { "chapter_no": 10, "chapter_name": "Foreign Exchange Exposure and Risk Management" },
+    { "chapter_no": 11, "chapter_name": "International Financial Management" },
+    { "chapter_no": 12, "chapter_name": "Interest Rate Risk Management" },
+    { "chapter_no": 13, "chapter_name": "Business Valuation" },
+    { "chapter_no": 14, "chapter_name": "Mergers, Acquisitions and Corporate Restructuring" },
+    { "chapter_no": 15, "chapter_name": "Startup Finance" }
+  ]
+}

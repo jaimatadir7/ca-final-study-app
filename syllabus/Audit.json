@@ -1,0 +1,25 @@
+{
+  "subject": "Auditing and Assurance",
+  "course": "CA Final (New Course)",
+  "chapters": [
+    { "chapter_no": 1, "chapter_name": "Quality Control" },
+    { "chapter_no": 2, "chapter_name": "General Auditing Principles and Auditors' Responsibilities" },
+    { "chapter_no": 3, "chapter_name": "Audit Planning, Strategy and Execution" },
+    { "chapter_no": 4, "chapter_name": "Materiality, Risk Assessment and Internal Control" },
+    { "chapter_no": 5, "chapter_name": "Audit Evidence" },
+    { "chapter_no": 6, "chapter_name": "Completion and Review" },
+    { "chapter_no": 7, "chapter_name": "Reporting" },
+    { "chapter_no": 8, "chapter_name": "Specialised Areas" },
+    { "chapter_no": 9, "chapter_name": "Related Services" },
+    { "chapter_no": 10, "chapter_name": "Review of Financial Information" },
+    { "chapter_no": 11, "chapter_name": "Prospective Financial Information and Other Assurance Services" },
+    { "chapter_no": 12, "chapter_name": "Digital Auditing & Assurance" },
+    { "chapter_no": 13, "chapter_name": "Group Audits" },
+    { "chapter_no": 14, "chapter_name": "Special Features of Audit of Banks & Non-Banking Financial Companies" },
+    { "chapter_no": 15, "chapter_name": "Overview of Audit of Public Sector Undertakings" },
+    { "chapter_no": 16, "chapter_name": "Internal Audit" },
+    { "chapter_no": 17, "chapter_name": "Due Diligence, Investigation & Forensic Accounting" },
+    { "chapter_no": 18, "chapter_name": "Sustainable Development Goals (SDG) & Environment, Social and Governance (ESG) Assurance" },
+    { "chapter_no": 19, "chapter_name": "Professional Ethics & Liabilities of Auditors" }
+  ]
+}
